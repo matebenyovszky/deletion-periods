@@ -1,5 +1,0 @@
-(2, 3, 4, 5, 6) 2520 tuples, 46 irredundant orbits PASS
-(2, 3, 6, 9, 12) 10920 tuples, 95 irredundant orbits PASS
-(2, 3, 4, 6, 8, 12) 49140 tuples, 326 irredundant orbits PASS
-(2, 4, 8, 16, 24) 57375 tuples, 240 irredundant orbits PASS
-(2, 3, 5, 10, 15) 12672 tuples, 169 irredundant orbits PASS

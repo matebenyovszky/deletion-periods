@@ -1,6 +1,0 @@
-projections 38
-9 (5, 12, 0, 0, 7, 5)
-9 singletons 2 Counter({(3, 2, 3): 3}) assignments 1728
-10 (58, 474, 168, 6, 221, 79)
-10 singletons 41 Counter({(3, 2, 3): 28, (2, 3, 2): 6, (3, 2, 2): 4}) assignments 74672
-PASS

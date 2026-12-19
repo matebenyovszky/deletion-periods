@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deletion, periods and reciprocal sums in minimal covering systems — Máté Benyovszky</title>
+<link rel="canonical" href="https://matebenyovszky.github.io/deletion-periods/">
+<meta name="description" content="A bound on periods of proper minimal covering subsets and the reciprocal-sum distribution at maximum period. Includes Lean proofs and computation checks.">
+<meta name="citation_title" content="Deletion, periods and reciprocal sums in minimal covering systems">
+<meta name="citation_author" content="Benyovszky, Máté">
+<meta name="citation_author_orcid" content="https://orcid.org/0009-0001-5301-6140">
+<meta name="citation_publication_date" content="2026/12/19">
+<meta name="citation_doi" content="10.5281/zenodo.25425745">
+<meta name="citation_pdf_url" content="https://matebenyovszky.github.io/deletion-periods/paper.pdf">
+<meta name="citation_language" content="en">
+<meta name="citation_abstract_html_url" content="https://matebenyovszky.github.io/deletion-periods/">
+<meta name="citation_firstpage" content="1">
+<meta name="citation_lastpage" content="11">
+<meta name="citation_keywords" content="Covering systems; irreducibility; periods; reciprocal sums">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","name":"Deletion, periods and reciprocal sums in minimal covering systems","headline":"Deletion, periods and reciprocal sums in minimal covering systems","author":{"@type":"Person","name":"Máté Benyovszky","identifier":"https://orcid.org/0009-0001-5301-6140"},"url":"https://matebenyovszky.github.io/deletion-periods/","identifier":"https://doi.org/10.5281/zenodo.25425745","datePublished":"2026-12-19","version":"1.0.0","inLanguage":"en","license":"https://creativecommons.org/licenses/by/4.0/","abstract":"A set of distinct moduli is MIN if suitable residue classes form a minimal covering system. For each MIN set with a proper MIN subset, we ask how many moduli must be deleted to obtain such a subset when the residues may be chosen afresh. We give an exposition of the deletion spectrum previously released in our Lean supplements. For k ≥ 12 the possible minimum deletion sizes are exactly 1, …, k − 11. We prove that a proper MIN subset of size r has least common multiple at most 9 · 2^(r−5). We attain this bound for r = 9 and k ≥ 13, and for all r ≥ 10 and k ≥ r + 3. The largest possible period of an unrestricted MIN set of size r ≥ 5 is 3 · 2^(r−3). For sets attaining this larger period we derive the complete distribution of reciprocal sums from Pollard's classification. At size k ≥ 7 the largest multiplicity is k − 5 and exactly three sums attain it.","encoding":{"@type":"MediaObject","contentUrl":"https://matebenyovszky.github.io/deletion-periods/paper.pdf","encodingFormat":"application/pdf"}}</script>
+<style>
+*{box-sizing:border-box}body{background:#fcfbf7;color:#202e39;font:1.15rem/1.63 Georgia,serif;margin:0}main{max-width:48rem;padding:clamp(1.25rem,5vw,3rem);margin:auto}header{font:600 .8rem/1.6 system-ui;letter-spacing:.08em;text-transform:uppercase;border-top:4px solid #126459;border-bottom:1px solid #b2c4be;padding:1rem 0;color:#155d53}h1{font-size:clamp(2rem,5.6vw,3.3rem);font-weight:500;line-height:1.1;letter-spacing:-.03em;margin:2rem 0 1rem}a{color:#075f57;text-underline-offset:.2em;overflow-wrap:anywhere}nav,footer,aside{font:1rem/1.6 system-ui}nav{display:flex;align-items:center;gap:1.1rem;flex-wrap:wrap;margin:1.5rem 0 2rem}nav a:first-child{padding:.6rem 1rem;background:#105d54;color:white;border-radius:4px;text-decoration:none}h2{font-size:1.45rem;font-weight:500;margin-bottom:.3rem}p{margin:.5rem 0 1rem}aside,footer{border-top:1px solid #b2c4be;padding-top:1.25rem;margin-top:1.5rem}footer{font-size:.9rem;color:#40535d}sup{font-size:.75em}a:focus-visible{outline:3px solid #ca7820;outline-offset:3px}
+</style></head>
+<body><main><header>Number theory &nbsp; / &nbsp; Preprint &nbsp; · &nbsp; 19 December 2026</header>
+<h1>Deletion, periods and reciprocal sums in minimal covering systems</h1>
+<p><a href="https://orcid.org/0009-0001-5301-6140" rel="author">Máté Benyovszky</a> &nbsp; · &nbsp; <a href="https://doi.org/10.5281/zenodo.25425745">10.5281/zenodo.25425745</a></p>
+<nav><a href="paper.pdf">Read PDF · 11 pages</a><a href="https://github.com/matebenyovszky/deletion-periods/releases/tag/v1.0.0">Supplement v1.0.0</a><a href="citation.bib" download>BibTeX</a></nav>
+<h2>Abstract</h2><p>A set of distinct moduli is MIN if suitable residue classes form a minimal covering system. For each MIN set with a proper MIN subset, we ask how many moduli must be deleted to obtain such a subset when the residues may be chosen afresh. We give an exposition of the deletion spectrum previously released in our Lean supplements. For k ≥ 12 the possible minimum deletion sizes are exactly 1, …, k − 11.</p><p>We prove that a proper MIN subset of size r has least common multiple at most 9 · 2<sup>r−5</sup>. We attain this bound for r = 9 and k ≥ 13, and for all r ≥ 10 and k ≥ r + 3. The largest possible period of an unrestricted MIN set of size r ≥ 5 is 3 · 2<sup>r−3</sup>. For sets attaining this larger period we derive the complete distribution of reciprocal sums from Pollard's classification. At size k ≥ 7 the largest multiplicity is k − 5 and exactly three sums attain it.</p>
+<aside><strong>Proofs and computations</strong><p>The <a href="https://github.com/matebenyovszky/deletion-periods/tree/v1.0.0/supplement/lean">325 Lean modules</a> and <a href="https://github.com/matebenyovszky/deletion-periods/blob/v1.0.0/supplement/paper/REVIEW.md">reproduction guide</a> accompany the preprint. The <a href="https://wiki.lefttosolve.com/knowledge/fcbdc99ba7e4540604fd">Left to Solve note</a> explains the maximum-period restriction for Erdős 1189(iii).</p>
+<p>The <a href="https://doi.org/10.5281/zenodo.25344241">earlier preprint</a> covers the threshold for reducibility and the splitting problem.</p></aside>
+<footer>MSC 2020 · 11B25, 11A07 &nbsp; · &nbsp; <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+<p>This preprint has not been externally peer-reviewed. The author directed the project and takes responsibility for the manuscript. He has not personally verified every step. The paper describes assistance from OpenAI Codex and Anthropic Claude and the scope of the formal checks.</p></footer>
+</main></body></html>
