@@ -8,6 +8,12 @@ Theorem 8 bounds the least common multiple of a proper subset of *r* moduli by *
 
 The first two theorems explain deletion results previously released in the Lean supplements of [the first preprint](https://doi.org/10.5281/zenodo.25182508) and [its revision](https://doi.org/10.5281/zenodo.25344241). The maximum-period restriction matters. The general reciprocal-sum problem in Erdős 1189(iii) remains outside the scope of these distribution results.
 
+## Citation and related problems
+
+[Article page](https://matebenyovszky.github.io/deletion-periods/) · [BibTeX](https://matebenyovszky.github.io/deletion-periods/citation.bib) · [Versioned release](https://github.com/matebenyovszky/deletion-periods/releases/tag/v1.0.0)
+
+Two Left to Solve notes describe how to use the results. The [period test for Erdős 1189(ii)](https://wiki.lefttosolve.com/knowledge/b782e849083810c088b9) rules out certain extensions before any residue search. The [counting method for Erdős 1189(iii)](https://wiki.lefttosolve.com/knowledge/fcbdc99ba7e4540604fd) applies to the maximum-period family. Both are related techniques with separate review on the Wiki.
+
 ## Reproduce the checks
 
 The [supplement](supplement/) directory contains the unpacked Zenodo archive. With Python 3.12, run the following in a fresh checkout before building any dependencies.
